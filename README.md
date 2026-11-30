@@ -6,13 +6,13 @@
 
 *轴心联廊。站在失重区的栏杆旁，街道与灯火沿着圆筒内壁围成一圈。*
 
-| 北端船坞 | 绿荫渡口 | 快艇驶过鹭汀桥 |
+| 北端船坞 | 《绿荫两岸》开场第一帧 | 快艇驶过鹭汀桥 |
 | :---: | :---: | :---: |
-| ![接驳船掠过圆筒外壳](docs/gallery/north-dock.webp) | ![渡船停在水面，远处的街区沿内壁弯向头顶](docs/gallery/luyin-ferry.webp) | ![快艇从红色拱桥下驶过](docs/gallery/luting-bridge.webp) |
-| **南岸公园钟楼** | **交易大厅** | **市集里的晚市** |
-| ![从公园树下望向钟楼与岸边高楼](docs/gallery/park-clock.webp) | ![灯下的摊位围着交易大厅的步行通道](docs/gallery/exchange-hall.webp) | ![傍晚的市集街道通向两座高楼之间](docs/gallery/evening-market.webp) |
+| ![接驳船掠过圆筒外壳](docs/gallery/north-dock.webp) | ![快艇近旁的水面、南岸钟楼与横跨两岸的红色拱桥](docs/gallery/luyin-city-opening.webp) | ![快艇从红色拱桥下驶过](docs/gallery/luting-bridge.webp) |
+| **南岸公园钟楼** | **双塔天桥** | **市集里的晚市** |
+| ![从公园树下望向钟楼与岸边高楼](docs/gallery/park-clock.webp) | ![两位行人走过双塔间的玻璃天桥，桥后可见圆筒内壁和云带](docs/gallery/twin-tower-skybridge.webp) | ![傍晚的市集街道通向两座高楼之间](docs/gallery/evening-market.webp) |
 
-桥下快艇和公园钟楼分别截自《绿荫两岸》DLSS 5 成片的 15.2 秒和 2.6 秒。其余五张来自最终剧照；七张网页预览合计约 895 KB。[素材署名](THIRD_PARTY.md)
+开场、桥下快艇和公园钟楼分别取自《绿荫两岸》DLSS 5 成片的第一帧、15.2 秒和 2.6 秒。双塔天桥取自《南埠黄昏》最终剧照《双塔之间》。七张网页预览合计约 879 KB。[素材署名](THIRD_PARTY.md)
 
 ### 从零拍出第 499 帧
 
