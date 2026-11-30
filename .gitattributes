@@ -12,6 +12,7 @@ audio/river_city_film/sources/** -text
 *.npz -text
 *.png -text
 *.jpg -text
+*.webp -text
 *.exr -text
 *.ttf -text
 *.otf -text

@@ -30,6 +30,8 @@
 
 ## 字体、项目图像与程序库
 
+README 的机位图保存在 `docs/gallery/`，由本项目最终剧照和《绿荫两岸》成片画面裁切、缩放并压缩为 WebP。画面涉及的实测楼群与摄影立面的来源及加工方式见上方素材表，这些预览沿用项目图像的授权范围。
+
 - `media/fonts/` 的五份字体来自 Noto CJK 与 Adobe Source Han，保留原文件、家族、版本、原作者和各自版权记录，使用 SIL OFL 1.1。工程的图形和标牌使用这些字体。南埠时刻表分支还保留历史排版对应的 PNG 供复现。[逐文件字体声明](media/font_notices/CREDITS.md) · [完整 OFL](media/font_notices/OFL.txt)
 - 三张工程摄影参考图为本项目历版轴心机位的固定图像，供 Blender 界面预览。`media/v3/gallery_deck_grain.png` 是项目使用 ImageGen 生成并选定的地板纹理，重建使用同一 PNG。生成提示和能够复造相同像素的流程未保留。三张南埠海报来自工程的 Pillow 绘图脚本。[河岸图件生成器](production/v3/river_ward/graphics.py) · [时刻表生成器](production/v3/still_folio/draw_timetable.py)
 - 项目自制参考图、海报、时刻表与生成纹理随包供复现工程。源码的 MIT 许可不为这些图片、其中的外部素材、项目名称或原著授予独立美术授权。题材源自刘慈欣《三体Ⅲ·死神永生》对亚洲一号的描写，街坊与具体工程由本项目设计。[作品与出版信息](https://read.douban.com/ebook/594929542/)
