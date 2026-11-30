@@ -1,0 +1,19 @@
+* text=auto
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.ass text eol=lf
+# Asset hashes identify original bytes, including textual glTF and source notices.
+media/** -text
+audio/sources/** -text
+audio/river_city_film/sources/** -text
+*.b3dm -text
+*.npz -text
+*.png -text
+*.jpg -text
+*.exr -text
+*.ttf -text
+*.otf -text
+*.bin -text
+*.wav -text

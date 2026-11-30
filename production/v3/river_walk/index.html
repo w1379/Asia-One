@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#13191b"><link rel="icon" href="data:,"><title>绿荫两岸 · 自由漫步</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#131719;color:#fbf7eb;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+canvas{display:block;width:100%;height:100%;outline:none}button,select{font:inherit;color:inherit;cursor:pointer}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;align-items:end;justify-content:space-between;padding:40px 3vw 24px;background:linear-gradient(transparent,rgba(4,12,15,.73));pointer-events:none}
+h1{font-family:Georgia,"Songti SC",SimSun,serif;letter-spacing:.12em;font-size:clamp(23px,2.3vw,36px);font-weight:500;margin:0 0 5px}.sub{font-size:12px;letter-spacing:.12em;color:#e0e1d9}
+button,select{background:#192420ed;border:1px solid #a4b5a659;border-radius:6px;padding:8px 14px}button:hover,button:focus-visible,select:focus-visible{background:#395044;outline:1px solid #c5d0b7}button:disabled{opacity:.5}
+.actions{display:flex;gap:8px;align-items:center;pointer-events:auto}#rate{font:12px Consolas,monospace;color:#e1e6d9;margin-right:5px}
+#hint{position:fixed;top:21px;left:50%;transform:translateX(-50%);margin:0;background:#15201de6;padding:8px 15px;border:1px solid #aab4a94d;border-radius:20px;font-size:13px;white-space:nowrap}
+#panel{position:fixed;bottom:83px;right:3vw;width:274px;background:#15201ef7;border:1px solid #b5bdaa66;box-shadow:0 12px 44px #0005;border-radius:10px;padding:16px}
+#panel h2{font-size:15px;margin:0 0 11px;letter-spacing:.13em}.places{display:grid;grid-template-columns:1fr 1fr;gap:6px}.places button{font-size:13px;text-align:left}#panel label{display:flex;align-items:center;justify-content:space-between;margin-top:16px;font-size:13px}
+#panel p{font-size:12px;line-height:1.7;color:#d3d9d1;margin:12px 0 0}#panel select{font-size:12px;padding:4px}
+#load{position:fixed;inset:0;display:grid;align-content:center;justify-items:center;gap:12px;background:linear-gradient(#0a1315a3,#0a1315c4),url('/assets/north.jpg') center/cover}
+#load strong{font-family:Georgia,SimSun,serif;font-weight:500;font-size:36px;letter-spacing:.18em}#load span{font-size:14px}body.walking .actions button,body.walking .sub{display:none}body.walking .bar{padding-bottom:14px}body.walking h1{font-size:18px}body.clean .bar,body.clean #hint{display:none}[hidden]{display:none!important}
+</style></head><body>
+<canvas id="view" aria-label="绿荫两岸三维步行场景" tabindex="0"></canvas>
+<div class="bar"><div><h1 id="place">绿荫两岸</h1><div class="sub">亚洲一号 · 黄昏漫步</div></div>
+<div class="actions"><span id="rate"></span><button id="menu" aria-expanded="false">地点与设置</button><button id="enter">开始步行</button></div></div>
+<p id="hint" hidden>点击画面进入步行 · WASD 移动 · 鼠标环顾 · Esc 释放鼠标</p>
+<section id="panel" hidden><h2>换个起点</h2><div id="places" class="places"></div><label>渲染精度<select id="quality"><option value="auto">自适应</option><option value="1">原生分辨率</option><option value=".75">75%</option><option value=".55">55%</option></select></label>
+<p>WASD 移动，Shift 快走，方向键转头。点击画面锁定鼠标，拖动也能环顾。Esc 暂停步行，H 隐藏界面。</p></section>
+<div id="load"><strong>绿荫两岸</strong><span id="status" role="status">正在打开黄昏街区…</span></div>
+<script type="module" src="/walk.js"></script></body></html>

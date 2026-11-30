@@ -1,0 +1,18 @@
+[Script Info]
+Title: Luyin City | closing signature
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Film,Noto Serif SC,55,&H00E0EBEF,&H00E0EBEF,&H6D171510,&H82100F0C,0,0,0,0,100,100,9,0,1,.75,1.1,7,0,0,0,1
+Style: Series,Noto Sans JP,20,&H00CDDFE2,&H00CDDFE2,&H57171510,&H82100F0C,0,0,0,0,100,100,3,0,1,.65,1.1,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:26.85,0:00:30.00,Film,,0,0,0,,{\pos(99,854)\fad(690,225)}绿荫两岸
+Dialogue: 0,0:00:27.03,0:00:30.00,Series,,0,0,0,,{\pos(103,931)\fad(580,225)}ASIA ONE   /   LUYIN

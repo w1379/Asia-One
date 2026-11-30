@@ -1,0 +1,28 @@
+[Script Info]
+Title: Asia One — five-shot cut
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 892
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+; Noto Serif SC, Noto Sans SC and Noto Sans JP Regular. SIL Open Font License 1.1.
+; From the repository root, apply after grading: -vf "ass=production/titles.ass"
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Station,Noto Serif SC,89,&H00DDE5E8,&H00DDE5E8,&H400A0B0C,&HA0000000,0,0,0,0,100,100,11,0,1,0,0,7,0,0,0,1
+Style: Era,Noto Sans SC,27,&H00A6BAD0,&H00A6BAD0,&H00A6BAD0,&HA0000000,0,0,0,0,100,100,3,0,1,0.32,0,7,0,0,0,1
+Style: English,Noto Sans JP,26,&H00CBD2D3,&H00CBD2D3,&H400A0B0C,&HA0000000,0,0,0,0,100,100,7,0,1,0,0,7,0,0,0,1
+Style: CreditTitle,Noto Serif SC,37,&H00DFE7E8,&H00DFE7E8,&H37090808,&H32000000,0,0,0,0,100,100,0.7,0,1,1.0,1.3,3,0,0,0,1
+Style: CreditBy,Noto Sans JP,25,&H00CFD7D6,&H00CFD7D6,&H37090808,&H32000000,0,0,0,0,100,100,1.2,0,1,1.0,1.3,3,0,0,0,1
+Style: Source,Noto Serif SC,22,&H00CBD3D5,&H00CBD3D5,&H640C0B09,&H80000000,0,0,0,0,100,100,1.1,0,1,0.5,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:04.20,Era,,0,0,0,,{\pos(421,63)\fad(670,480)}掩体纪元11年
+Dialogue: 1,0:00:00.72,0:00:04.20,Station,,0,0,0,,{\move(415,94,415,90,0,1100)\fad(730,480)}亚洲一号
+Dialogue: 1,0:00:00.96,0:00:04.20,English,,0,0,0,,{\pos(421,185)\fad(690,480)}ASIA ONE
+Dialogue: 1,0:00:01.42,0:00:04.20,Source,,0,0,0,,{\pos(421,238)\fad(560,480)}取材自刘慈欣《三体Ⅲ·死神永生》
+Dialogue: 1,0:00:26.95,0:00:29.55,CreditTitle,,0,0,0,,{\pos(1805,797)\fad(340,310)}Beyond These Walls
+Dialogue: 1,0:00:26.95,0:00:29.55,CreditBy,,0,0,0,,{\pos(1805,826)\fad(340,310)}Music by Scott Buckley   /   CC BY 4.0

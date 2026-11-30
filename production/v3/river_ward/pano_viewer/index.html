@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>绿荫南埠 · 全景选景</title>
+<link rel="stylesheet" href="/pannellum.css">
+<style>
+  :root { color-scheme: dark; font: 15px system-ui, "Microsoft YaHei", sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #101618; color: #f8f8f5; }
+  #panorama { position: fixed; inset: 0; }
+  .bar { position: fixed; top: 16px; left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: flex-start; pointer-events: none; }
+  h1, button, .status, nav { background: rgba(20, 27, 29, .92); border: 1px solid #526064; border-radius: 7px; color: #f8f8f5; }
+  h1 { margin: 0; padding: 8px 12px; font-size: 16px; font-weight: 550; }
+  button { padding: 8px 12px; font: inherit; cursor: pointer; }
+  button:hover { background: #3d4b4b; }
+  button:focus-visible { outline: 2px solid #a6e1d1; outline-offset: 2px; }
+  #fullscreen { pointer-events: auto; }
+  .dock { position: fixed; bottom: max(16px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); max-width: calc(100% - 24px); }
+  nav { display: flex; gap: 3px; padding: 4px; overflow-x: auto; }
+  nav button { border: 0; white-space: nowrap; background: transparent; }
+  nav button[aria-current="true"] { background: #d3e5dd; color: #182929; }
+  .hint { display: block; text-align: center; margin: 0 0 7px; font-size: 12px; color: #fff; text-shadow: 0 1px 3px #000, 0 0 5px #000; pointer-events: none; }
+  .status { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); margin: 0; padding: 9px 14px; text-align: center; }
+  [hidden] { display: none !important; }
+  @media(max-width: 700px) { .bar { top: 10px; left: 10px; right: 10px; } .dock { width: calc(100% - 16px); max-width: none; } }
+</style>
+<div id="panorama" aria-label="可拖动的全景图"></div>
+<header class="bar"><h1>绿荫南埠 · 全景选景</h1><button id="fullscreen" type="button" hidden>全屏</button></header>
+<div class="dock"><span class="hint">拖动环视 · 滚轮或双指缩放</span><nav aria-label="切换机位"></nav></div>
+<p class="status" role="status">正在读取全景…</p>
+<script src="/pannellum.js"></script>
+<script>
+  const nav = document.querySelector("nav");
+  const status = document.querySelector(".status");
+  const full = document.querySelector("#fullscreen");
+  if (document.fullscreenEnabled) {
+    full.hidden = false;
+    full.onclick = async () => {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+    };
+    document.addEventListener("fullscreenchange", () => {
+      full.textContent = document.fullscreenElement ? "退出全屏" : "全屏";
+    });
+  }
+
+  async function openReview() {
+    const response = await fetch("/manifest.json", {cache: "no-cache"});
+    if (!response.ok) throw Error("manifest");
+    const manifest = await response.json();
+    const scenes = {};
+    const buttons = new Map();
+    const initialId = location.hash.slice(1) || manifest.default;
+    const look = new URLSearchParams(location.search).get("yaw") ??
+      (!location.hash && Number.isFinite(manifest.reviewYaw) ? String(manifest.reviewYaw) : null);
+    for (const view of manifest.views) {
+      if (!/^\d{2}$/.test(view.id)) continue;
+      const id = view.id;
+      const sideView = id === initialId && look !== null && look.trim() !== "" && Number.isFinite(Number(look));
+      scenes[id] = {
+        type: "equirectangular", panorama: "/" + id + ".jpg",
+        yaw: sideView ? Number(look) % 360 : (view.yaw ?? 0),
+        pitch: sideView ? 0 : (view.pitch ?? 0), hfov: view.hfov ?? 85
+      };
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = id + " " + view.name;
+      button.onclick = () => {
+        if (viewer.getScene() !== id) location.hash = id;
+      };
+      buttons.set(id, button);
+      nav.append(button);
+    }
+    const fromUrl = () => location.hash.slice(1);
+    const first = scenes[fromUrl()] ? fromUrl() : manifest.default;
+    const viewer = pannellum.viewer("panorama", {
+      default: {firstScene: first, autoLoad: true, showControls: false, compass: false,
+        minHfov: 48, maxHfov: 115, sceneFadeDuration: 0, escapeHTML: true,
+        strings: {loadingLabel: "载入全景中…", genericWebGLError: "浏览器无法启动 WebGL 全景显示。"}},
+      scenes
+    });
+    function select(id) {
+      for (const [key, button] of buttons) button.setAttribute("aria-current", String(key === id));
+      buttons.get(id)?.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+    select(first);
+    viewer.on("scenechange", select);
+    viewer.on("load", () => { status.hidden = true; });
+    if (viewer.isLoaded()) status.hidden = true;
+    viewer.on("error", () => {
+      status.textContent = "当前全景加载失败。请刷新，或选择其他机位。";
+      status.hidden = false;
+    });
+    addEventListener("hashchange", () => {
+      const id = scenes[fromUrl()] ? fromUrl() : manifest.default;
+      if (id !== viewer.getScene()) viewer.loadScene(id);
+    });
+  }
+  openReview().catch(() => { status.textContent = "选景列表读取失败，请刷新页面重试。"; });
+</script>
+</html>

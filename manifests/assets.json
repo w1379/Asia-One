@@ -1,0 +1,947 @@
+{
+  "format": 1,
+  "sources": {
+    "tree_small_02": {
+      "title": "Tree Small 02",
+      "creator": "Rico Cilliers",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/tree_small_02"
+    },
+    "grass_medium_01": {
+      "title": "Grass Medium 01",
+      "creator": "Rob Tuytel and Rico Cilliers",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/grass_medium_01"
+    },
+    "modular_urban_apartments_facade": {
+      "title": "Modular Urban Apartments Facade",
+      "creator": "James Ray Cock",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/modular_urban_apartments_facade"
+    },
+    "concrete_floor_02": {
+      "title": "Concrete Floor 02",
+      "creator": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/concrete_floor_02"
+    },
+    "granite_tile": {
+      "title": "Granite Tile",
+      "creator": "Charlotte Baglioni",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/granite_tile"
+    },
+    "metal_plate_02": {
+      "title": "Metal Plate 02",
+      "creator": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/metal_plate_02"
+    },
+    "bitumen": {
+      "title": "Bitumen",
+      "creator": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/bitumen"
+    },
+    "box_profile_metal_sheet": {
+      "title": "Box Profile Metal Sheet",
+      "creator": "Amal Kumar",
+      "license": "CC0-1.0",
+      "source": "https://polyhaven.com/a/box_profile_metal_sheet"
+    },
+    "Facade005": {
+      "title": "Facade005",
+      "creator": "Lennart Demes / ambientCG",
+      "license": "CC0-1.0",
+      "source": "https://ambientcg.com/a/Facade005"
+    },
+    "Facade010": {
+      "title": "Facade010",
+      "creator": "Lennart Demes / ambientCG",
+      "license": "CC0-1.0",
+      "source": "https://ambientcg.com/a/Facade010"
+    },
+    "Facade014": {
+      "title": "Facade014",
+      "creator": "Lennart Demes / ambientCG",
+      "license": "CC0-1.0",
+      "source": "https://ambientcg.com/a/Facade014"
+    },
+    "Facade018A": {
+      "title": "Facade018A",
+      "creator": "Lennart Demes / ambientCG",
+      "license": "CC0-1.0",
+      "source": "https://ambientcg.com/a/Facade018A"
+    },
+    "Facade020B": {
+      "title": "Facade020B",
+      "creator": "Lennart Demes / ambientCG",
+      "license": "CC0-1.0",
+      "source": "https://ambientcg.com/a/Facade020B"
+    },
+    "plateau": {
+      "title": "3D City Model (Project PLATEAU), Tokyo 23 wards FY2022, Shinjuku LOD2",
+      "creator": "MLIT Japan and contributing local public authorities",
+      "license": "CC-BY-4.0",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-2022"
+    },
+    "noto": {
+      "title": "Noto CJK (SC/JP)",
+      "creator": "Adobe and contributors; see per-font embedded notices and media/font_notices/CREDITS.md",
+      "license": "OFL-1.1",
+      "source": "https://github.com/notofonts/noto-cjk"
+    },
+    "sourcehan": {
+      "title": "Source Han Sans JP",
+      "creator": "Adobe and contributors; see per-font embedded notices and media/font_notices/CREDITS.md",
+      "license": "OFL-1.1",
+      "source": "https://github.com/adobe-fonts/source-han-sans"
+    },
+    "jupiter": {
+      "title": "Cassini PIA07782, cylindrical map without grid",
+      "creator": "NASA/JPL/Space Science Institute",
+      "license": "NASA-JPL-image-policy",
+      "source": "https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/"
+    },
+    "prints": {
+      "title": "Axial gallery photographic references",
+      "creator": "Asia One project",
+      "license": "Project-artwork; see THIRD_PARTY.md",
+      "source": "production/"
+    },
+    "deck": {
+      "title": "Gallery floor grain; fixed generated image",
+      "creator": "Asia One project using ImageGen",
+      "license": "Project-artwork; see THIRD_PARTY.md",
+      "source": "production/v3/gallery_deck.py"
+    },
+    "river_graphics": {
+      "title": "River Ward posters from the Pillow drawing recipe",
+      "creator": "Asia One project",
+      "license": "Project-artwork; see THIRD_PARTY.md",
+      "source": "production/v3/river_ward/graphics.py"
+    },
+    "timetable": {
+      "title": "Liangtan evening timetable; fixed original raster",
+      "creator": "Asia One project",
+      "license": "Project-artwork; see THIRD_PARTY.md",
+      "source": "production/v3/still_folio/draw_timetable.py"
+    },
+    "Scott_Buckley_Origami.mp3": {
+      "title": "Origami",
+      "creator": "Scott Buckley",
+      "license": "CC-BY-4.0; see composer usage notes in THIRD_PARTY.md",
+      "source": "https://www.scottbuckley.com.au/library/origami/"
+    },
+    "Scott_Buckley_Beyond_These_Walls.mp3": {
+      "title": "Beyond These Walls",
+      "creator": "Scott Buckley",
+      "license": "CC-BY-4.0; see composer usage notes in THIRD_PARTY.md",
+      "source": "https://www.scottbuckley.com.au/library/beyond-these-walls/"
+    },
+    "Pontoon_Marina.wav": {
+      "title": "Pontoon, marina",
+      "creator": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/pontoon-marina-s1444.html"
+    },
+    "Pedestrian_Voices.wav": {
+      "title": "Group of Asian tourists",
+      "creator": "Pierre Sibanarco",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/group-of-asian-tourists-s2677.html"
+    },
+    "Tram_Passing_02.wav": {
+      "title": "Tram passing #2",
+      "creator": "Joseph Sardin and Axeline T.",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/tram-passing-2-s3372.html"
+    },
+    "Covered_Market_3346.wav": {
+      "title": "Covered market #1",
+      "creator": "Joseph Sardin and Axeline T.",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/covered-market-1-s3346.html"
+    },
+    "Ferry_Foredeck.wav": {
+      "title": "Boat – Foredeck",
+      "creator": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/boat-foredeck-s0694.html"
+    },
+    "Rowing_Quickly.wav": {
+      "title": "Rowing Quickly",
+      "creator": "Joseph Sardin",
+      "license": "CC0-1.0",
+      "source": "https://bigsoundbank.com/rowing-quickly-s1513.html"
+    }
+  },
+  "files": [
+    {
+      "path": "audio/river_city_film/sources/Covered_Market_3346.wav",
+      "delivery": "bundled",
+      "source_id": "Covered_Market_3346.wav",
+      "bytes": 30737902,
+      "sha256": "d6ef266a593d161bd2d7eb02bea0721cc1c8e08fb1a841d319170edb9e9cb956",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3346.wav"
+    },
+    {
+      "path": "audio/sources/Ferry_Foredeck.wav",
+      "delivery": "bundled",
+      "source_id": "Ferry_Foredeck.wav",
+      "bytes": 20862626,
+      "sha256": "699be47b97afac372491169eb01c8c8513b6790bb0de2762c681fd12826be997",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0694.wav"
+    },
+    {
+      "path": "audio/sources/Pedestrian_Voices.wav",
+      "delivery": "bundled",
+      "source_id": "Pedestrian_Voices.wav",
+      "bytes": 13438510,
+      "sha256": "db240d8d09507c58df002f6b377e34cb938c0332c2f5f0168b47fa0f4d05efdd",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2677.wav"
+    },
+    {
+      "path": "audio/sources/Pontoon_Marina.wav",
+      "delivery": "bundled",
+      "source_id": "Pontoon_Marina.wav",
+      "bytes": 41385264,
+      "sha256": "7f66c03735001aa7732c46aa828993cf434a0f71b2fabf018333d059ebeaee35",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1444.wav"
+    },
+    {
+      "path": "audio/sources/Rowing_Quickly.wav",
+      "delivery": "bundled",
+      "source_id": "Rowing_Quickly.wav",
+      "bytes": 7086614,
+      "sha256": "7de3f074f4814afe6979ff75fb179cdf02093a69b0688942f7024a92c86d97a7",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1513.wav"
+    },
+    {
+      "path": "audio/sources/Scott_Buckley_Beyond_These_Walls.mp3",
+      "delivery": "download",
+      "source_id": "Scott_Buckley_Beyond_These_Walls.mp3",
+      "bytes": 16698767,
+      "sha256": "a862ae87b926cbf0ef40f8535acad3174f5eec10658893312452c815dcf61866",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2021/05/sb_beyondthesewalls.mp3"
+    },
+    {
+      "path": "audio/sources/Scott_Buckley_Origami.mp3",
+      "delivery": "download",
+      "source_id": "Scott_Buckley_Origami.mp3",
+      "bytes": 7572590,
+      "sha256": "8b8edd81ee2110a62169b48e3233e1556c0f9de10003b21f41a28e5b4bcbfe14",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/10/Origami.mp3"
+    },
+    {
+      "path": "audio/sources/Tram_Passing_02.wav",
+      "delivery": "bundled",
+      "source_id": "Tram_Passing_02.wav",
+      "bytes": 3875050,
+      "sha256": "9e08ace7dd4b53b9c9a4a70ff726994bfe997132a7a96d102d3d6e7083b6e0a9",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3372.wav"
+    },
+    {
+      "path": "media/Camera_reference.jpg",
+      "delivery": "bundled",
+      "source_id": "prints",
+      "bytes": 629065,
+      "sha256": "d1cbf4a1c2307c8dfd87aedd8b1accc885188bad6f87b99baf4cd0204cdb479a"
+    },
+    {
+      "path": "media/Camera_reference_II.jpg",
+      "delivery": "bundled",
+      "source_id": "prints",
+      "bytes": 1183603,
+      "sha256": "33cbf4547f66f5ba9ee558466c4c82df8981b0783dafe0ee5b58ef98a679c1e8"
+    },
+    {
+      "path": "media/Jupiter_PIA07782_NASA_JPL_SSI.jpg",
+      "delivery": "bundled",
+      "source_id": "jupiter",
+      "bytes": 529203,
+      "sha256": "e50512c0eaad14c29c733243ee32ccefadfc25d19b914833b40ae6e246b343bc"
+    },
+    {
+      "path": "media/facades/Facade005_2K-JPG_Color.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade005",
+      "bytes": 2239215,
+      "sha256": "2ec9bba33d2b41d9c4c15a08ba67b95c8709b31f3d1c0670aff27189c100c136"
+    },
+    {
+      "path": "media/facades/Facade005_2K-JPG_Displacement.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade005",
+      "bytes": 466662,
+      "sha256": "226f3147fc801284136251802265af16a6f5784d5fd30c1207a56c6441ff9b54"
+    },
+    {
+      "path": "media/facades/Facade005_2K-JPG_Metalness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade005",
+      "bytes": 477341,
+      "sha256": "0fe590e33f67211b9d8f45c719bea5a5eab961487528f61802dd1e4201af518c"
+    },
+    {
+      "path": "media/facades/Facade005_2K-JPG_Roughness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade005",
+      "bytes": 1187663,
+      "sha256": "53ebd47c09b27507403a37971ad31ed0f6c9a4bd2524af2fcf673207647347e1"
+    },
+    {
+      "path": "media/facades/Facade010_2K-JPG_Color.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade010",
+      "bytes": 2959727,
+      "sha256": "31d51f8144d9f5c578b32fcbd63f448dc96743e35ff76763980d468a16aa124c"
+    },
+    {
+      "path": "media/facades/Facade010_2K-JPG_Displacement.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade010",
+      "bytes": 1993732,
+      "sha256": "43ea266964c1500be5bd9c35626a2f21be88b7aa68b4373c40cd1a4bceb2d783"
+    },
+    {
+      "path": "media/facades/Facade010_2K-JPG_Emission.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade010",
+      "bytes": 2336946,
+      "sha256": "e52af4956811a88e763f9d513bfba254d9124cf7f777e004edf32adf0d0a2f96"
+    },
+    {
+      "path": "media/facades/Facade010_2K-JPG_Metalness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade010",
+      "bytes": 1196635,
+      "sha256": "958830c5b6eb031f51867308e2d22ade1c59e19c17cf2c52ebd28e2bad27cc71"
+    },
+    {
+      "path": "media/facades/Facade010_2K-JPG_Roughness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade010",
+      "bytes": 2158985,
+      "sha256": "61b5ef4f21accbad4fce0630063b38f085ae4a90efca28929a1dd97461e4e55a"
+    },
+    {
+      "path": "media/facades/Facade014_2K-JPG_Color.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade014",
+      "bytes": 4484770,
+      "sha256": "33ede96b09b91702dd716c8c035cd5cade74522d4af2b0a888ed94ded31a5d11"
+    },
+    {
+      "path": "media/facades/Facade014_2K-JPG_Displacement.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade014",
+      "bytes": 1500863,
+      "sha256": "2f4aaf1b965f1959ede748cdc584c44457814242f49e8498437061559d7bf391"
+    },
+    {
+      "path": "media/facades/Facade014_2K-JPG_Emission.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade014",
+      "bytes": 590931,
+      "sha256": "ee92bf343f98459492c33f64ffeef025b48579e343eb968bb6523cbd5ea49e1b"
+    },
+    {
+      "path": "media/facades/Facade014_2K-JPG_Roughness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade014",
+      "bytes": 2260229,
+      "sha256": "a9f9579018c85c48f8cc011f331aaf2e7721a61631632fdfc5d44d4769165463"
+    },
+    {
+      "path": "media/facades/Facade018A_2K-JPG_Color.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade018A",
+      "bytes": 3883143,
+      "sha256": "af15aa8ca779580b7c16c03b2afbdda72354b98d7b29825629519e6955c8cbe5"
+    },
+    {
+      "path": "media/facades/Facade018A_2K-JPG_Displacement.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade018A",
+      "bytes": 709941,
+      "sha256": "beef8346a52187f4cc9781948aafa24923e79829dfba239b3456be4f976390ff"
+    },
+    {
+      "path": "media/facades/Facade018A_2K-JPG_Emission.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade018A",
+      "bytes": 16545,
+      "sha256": "2cca60444868d00dc625217f4347b53aacde9b51ba06792ff11de0758accd7fb"
+    },
+    {
+      "path": "media/facades/Facade018A_2K-JPG_Metalness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade018A",
+      "bytes": 164996,
+      "sha256": "910e908da4c3e25fe5676f0df0c9dfe99d9ab632ba74682ec1427fda2b0d7c31"
+    },
+    {
+      "path": "media/facades/Facade018A_2K-JPG_Roughness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade018A",
+      "bytes": 1991850,
+      "sha256": "22f342020eafb74b61d3a8ef5a4e5f02b32cc9455bf0b82b386db811709e0cc6"
+    },
+    {
+      "path": "media/facades/Facade020B_2K-JPG_Color.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade020B",
+      "bytes": 4162441,
+      "sha256": "65ff61be880ab504f2c81c6400c47ba9a0d00806734ba3b729fef8504c80c26e"
+    },
+    {
+      "path": "media/facades/Facade020B_2K-JPG_Displacement.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade020B",
+      "bytes": 745900,
+      "sha256": "863cfb19ead4dbbf6ff52badce9da60d6bf20a925cbb814f4ebf556d5896fc80"
+    },
+    {
+      "path": "media/facades/Facade020B_2K-JPG_Emission.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade020B",
+      "bytes": 411839,
+      "sha256": "551b891a3d3572663a288603f3ae4e4feba2ce8bc8a5330ba183065f74b0b655"
+    },
+    {
+      "path": "media/facades/Facade020B_2K-JPG_Metalness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade020B",
+      "bytes": 186275,
+      "sha256": "25de9301a5a3721f9576cfc04937d58d6e62d5dfb8db7dbf75ae093b2213470e"
+    },
+    {
+      "path": "media/facades/Facade020B_2K-JPG_Roughness.jpg",
+      "delivery": "bundled",
+      "source_id": "Facade020B",
+      "bytes": 2013490,
+      "sha256": "44a4b7de11ee3bf5557bcf8cbe49e4a9b4a4bb1a05e89cdc71acf76313577d84"
+    },
+    {
+      "path": "media/fonts/NotoSansJP-Bold.ttf",
+      "delivery": "bundled",
+      "source_id": "noto",
+      "bytes": 5727828,
+      "sha256": "778214c61deec84ce9f74164f1be5756807a9895feac2d7a553fdd7d410070d4"
+    },
+    {
+      "path": "media/fonts/NotoSansJP-Regular.ttf",
+      "delivery": "bundled",
+      "source_id": "noto",
+      "bytes": 5732824,
+      "sha256": "fb3df01b4182734d021d79ec5bac17903bb681e926a059c59ed81a373d612241"
+    },
+    {
+      "path": "media/fonts/NotoSansSC-VF.ttf",
+      "delivery": "bundled",
+      "source_id": "noto",
+      "bytes": 17773244,
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a"
+    },
+    {
+      "path": "media/fonts/NotoSerifSC-VF.ttf",
+      "delivery": "bundled",
+      "source_id": "noto",
+      "bytes": 25129160,
+      "sha256": "a4aed9985a5916fbf6690456f8732a9fccd517938e353165d4142b4f11a39280"
+    },
+    {
+      "path": "media/fonts/SourceHanSansJP-Bold.otf",
+      "delivery": "bundled",
+      "source_id": "sourcehan",
+      "bytes": 4820444,
+      "sha256": "1c17c93069cf248b0af73f972c0a88dcc3d764f0af4e20cae153cf512e70c9b6"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/grass_medium_01_1k.blend",
+      "delivery": "download",
+      "source_id": "grass_medium_01",
+      "bytes": 1832028,
+      "sha256": "5bbeaf7161508c1de66f137e7fcaec6fdea9c4ac0faa134c384c89c97271bec2",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/grass_medium_01/grass_medium_01_1k.blend"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/textures/grass_medium_01_alpha_1k.png",
+      "delivery": "bundled",
+      "source_id": "grass_medium_01",
+      "bytes": 648718,
+      "sha256": "711a8e49af758d6a6ce1f610db858899a27be19da6d1866bd35c13bc7b8ffeff"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "grass_medium_01",
+      "bytes": 395673,
+      "sha256": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/textures/grass_medium_01_dry_diff_1k.png",
+      "delivery": "bundled",
+      "source_id": "grass_medium_01",
+      "bytes": 2167830,
+      "sha256": "da85639d6eb8f029b50e7920aaf7e649940541bb24fe6ad239dbae7400af2eb2"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/textures/grass_medium_01_nor_gl_1k.exr",
+      "delivery": "bundled",
+      "source_id": "grass_medium_01",
+      "bytes": 2021011,
+      "sha256": "7e9c4ca6dfca96b67e799a268493a6871ffaa215624dd1ade8b09044095f2a1d"
+    },
+    {
+      "path": "media/quay_gardens/grass_medium_01/textures/grass_medium_01_rough_1k.exr",
+      "delivery": "bundled",
+      "source_id": "grass_medium_01",
+      "bytes": 900132,
+      "sha256": "79a4d6ac2b567c4b7a394a11e1a57c7823730c02878f792153ce5a41dfacedee"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_branch_diff_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 1277270,
+      "sha256": "a93ce54213c4a98cd01cb5c5f7ab46b77defcd66e1dd082e6912f6e60632e630"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 5754879,
+      "sha256": "0338a1400391893fdf6c6cbd1c22a573d6ab2300ad771d4916184bf206e1a671"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_branch_rough_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 421614,
+      "sha256": "f285a54d141f30e39c7741e84a813c5cbccd9e9ee397af687176213f77d3e9a5"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 863246,
+      "sha256": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_leaves_alpha_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 264711,
+      "sha256": "4f143e2dda8a6a572f427ac378b92255d21761e4611de0d26e21816c01aa533b"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_leaves_diff_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 2338424,
+      "sha256": "d3fc48522c76aa1f91076c6b86f302669822ebe4e2acabd67d42c4d57eaa5ba0"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 4903387,
+      "sha256": "fa4ad390f2e68b745db8f568cad64c3272696c5e01312ae564795e37724d79b8"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_leaves_rough_1k.png",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 1043665,
+      "sha256": "f005213467e38bcb355b00c9a6eb9896b8d810ee885d5c7fa308d9f3326ef602"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_nor_gl_1k.exr",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 2462999,
+      "sha256": "cf999e30663267b55b6fab43ca97c1e96176bdc67268e6c25854d53f15267d64"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/textures/tree_small_02_rough_1k.exr",
+      "delivery": "bundled",
+      "source_id": "tree_small_02",
+      "bytes": 978557,
+      "sha256": "1ed5ad24397c065beb2b2d3521470730f24e957cbd5fb323ad3f9b6d267b4585"
+    },
+    {
+      "path": "media/quay_gardens/tree_small_02/tree_small_02_1k.blend",
+      "delivery": "download",
+      "source_id": "tree_small_02",
+      "bytes": 63805841,
+      "sha256": "af3fef6da3eb97057d9d4d3c4281c5944696b8d518715deddd8500482d30b1bd",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/tree_small_02/tree_small_02_1k.blend"
+    },
+    {
+      "path": "media/residence/modular_urban_apartments_facade.bin",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 8168772,
+      "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2"
+    },
+    {
+      "path": "media/residence/modular_urban_apartments_facade_1k.gltf",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 270799,
+      "sha256": "1a5a17dffd27fb9e1236dea7e51c4e0393a9d88ed0885a0621e67a37f80b27eb"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 790231,
+      "sha256": "16c23388d22461b5fc8f2a879e5549bc1591d99e0da4f0c057fe2a49c458da38"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 576336,
+      "sha256": "038083f96e63d92e6a30685f1a7f5b5b01a6448118dfecd6ed364d31088db7df"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 544638,
+      "sha256": "e5bac0355cbacb09d4400398f7e5f159624fb0519d5c007b639da75e59137030"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 533411,
+      "sha256": "71c2ab6cfe97411f0111e99658b88cd22946abc96a3ed67051e06dab8dde5cb8"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 519200,
+      "sha256": "aac6cb79d9a3f73ad360077a439e1b81b1e919d6ace658a27225b20858bcad3c"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 1003277,
+      "sha256": "79cebca9b98dcb62efc5474a2d236c98a34b7260b58a65db24e501acf60de66c"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 651756,
+      "sha256": "b3fe0aa9389d827afa4a29e15842209a6d8dadb86eca9a0b462c2c9fe4f58987"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 553769,
+      "sha256": "62510c9e167363da1ff101b03d0c7705c74cb0e20bb02fc7bc0596f9da26ac8c"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 850037,
+      "sha256": "65cf274a67914590329b67eb6d926377d5aa45fa326afb91caa8781a30c99160"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 706292,
+      "sha256": "45a49a17b19b7d579237ec343b56ebee79ce1b06cb9d1179af8609d64ee1c27f"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 499399,
+      "sha256": "10097392fa107eb3723fff229f1f9522dedd2f91e4bdc3eaac884325d42ddf8e"
+    },
+    {
+      "path": "media/residence/textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+      "delivery": "bundled",
+      "source_id": "modular_urban_apartments_facade",
+      "bytes": 820776,
+      "sha256": "8a87d143725ec32951061b55935ffcef426755b0d11236d93e8b18cf94612498"
+    },
+    {
+      "path": "media/roofing/bitumen_diff_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "bitumen",
+      "bytes": 2015524,
+      "sha256": "709bf2bd8753197f90c0ea1fc3a735c1e06ffd7cb4aabdb9bd9401f9df607e31"
+    },
+    {
+      "path": "media/roofing/bitumen_disp_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "bitumen",
+      "bytes": 174002,
+      "sha256": "cc998360206cd5c460fb14c77b91aad0b35975f5ecefd630c327e9fd02a8594f"
+    },
+    {
+      "path": "media/roofing/bitumen_rough_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "bitumen",
+      "bytes": 1275291,
+      "sha256": "0e1ad6b7542b826ae084d373eec033db9578368d3769ce51101e275230516e78"
+    },
+    {
+      "path": "media/roofing/box_profile_metal_sheet_diff_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "box_profile_metal_sheet",
+      "bytes": 1473974,
+      "sha256": "ac6136f370a9ec7370e2bac2e5467cabd92857693033e1a49fa67a5cafa1303b"
+    },
+    {
+      "path": "media/roofing/box_profile_metal_sheet_disp_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "box_profile_metal_sheet",
+      "bytes": 588975,
+      "sha256": "5292e099b62519bc032ae6bfdb0dc40fe60bea2d7aeae9dd59c5adc00f5dbbe2"
+    },
+    {
+      "path": "media/roofing/box_profile_metal_sheet_rough_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "box_profile_metal_sheet",
+      "bytes": 2560698,
+      "sha256": "90a1325e7c6d5025609acc487301e64705fd3cbfa5e0622e595c194de25f5b42"
+    },
+    {
+      "path": "media/surfaces/concrete_floor_02_diff_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "concrete_floor_02",
+      "bytes": 3310792,
+      "sha256": "b08a20dcb306d08ee7f4a05ec216b19b7fd37e95745998ec5f81ecedaac1f0e9"
+    },
+    {
+      "path": "media/surfaces/concrete_floor_02_disp_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "concrete_floor_02",
+      "bytes": 438795,
+      "sha256": "42d7bc227614d6a12a7d0d4f009bd17db478965957b9b23b87daceaa10eb1d08"
+    },
+    {
+      "path": "media/surfaces/concrete_floor_02_rough_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "concrete_floor_02",
+      "bytes": 1417673,
+      "sha256": "cb539b0f8fdc8c63241683e01c923eb040fa701ec4c60cff27b674294746ae67"
+    },
+    {
+      "path": "media/surfaces/granite_tile_diff_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "granite_tile",
+      "bytes": 2938829,
+      "sha256": "758f9b1cdce11bc6f6a805cdea18fb789639befe40608020ab6087c5c1cba1e5"
+    },
+    {
+      "path": "media/surfaces/granite_tile_disp_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "granite_tile",
+      "bytes": 1249779,
+      "sha256": "47f7a2871aac0ad2218440ee25f7ce8ec6b71ae7bbd66bd566d781479a3f373b"
+    },
+    {
+      "path": "media/surfaces/granite_tile_rough_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "granite_tile",
+      "bytes": 2738066,
+      "sha256": "cc05cf72ced0fdad6c6adb9d87c5b8cfc7afff7b045035974622378b38a558be"
+    },
+    {
+      "path": "media/surfaces/metal_plate_02_diff_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "metal_plate_02",
+      "bytes": 2604239,
+      "sha256": "2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581"
+    },
+    {
+      "path": "media/surfaces/metal_plate_02_disp_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "metal_plate_02",
+      "bytes": 690194,
+      "sha256": "c821cbddb7c8d030f34a25202610b860cce00fae40ab96e4d56c7b27da52f160"
+    },
+    {
+      "path": "media/surfaces/metal_plate_02_rough_2k.jpg",
+      "delivery": "bundled",
+      "source_id": "metal_plate_02",
+      "bytes": 3818263,
+      "sha256": "7abccc92dfebe4c6fd21b57b4de659a3b8be7747434af39306fcff2059927734"
+    },
+    {
+      "path": "media/survey/buildings.npz",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 1557070,
+      "sha256": "e7b837a24c1668899674c5014ab5105a6e36fd262f1129a40743473c7a8cef39"
+    },
+    {
+      "path": "media/survey/catalog.json",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 45257,
+      "sha256": "4459994fbb3919a234cae37a0187399dc90842548a3c406da21295477303144b"
+    },
+    {
+      "path": "media/survey/source/data182.b3dm",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 8923480,
+      "sha256": "d06b9a348e68a93368cd1009bc49f2b71fb3b1c9e9419886e1bca02fa4079d24",
+      "url": "https://assets.cms.plateau.reearth.io/assets/57/e338bc-4e38-447c-a82e-0f4a7b075ed0/13100_tokyo23-ku_2022_3dtiles_1_1_op_bldg_13104_shinjuku-ku_lod2/data/data182.b3dm"
+    },
+    {
+      "path": "media/survey/source/data184.b3dm",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 9700764,
+      "sha256": "17936f06144c05aa5cfbceaaecd76c66b8f068db91379f202c3d39afc330324f",
+      "url": "https://assets.cms.plateau.reearth.io/assets/57/e338bc-4e38-447c-a82e-0f4a7b075ed0/13100_tokyo23-ku_2022_3dtiles_1_1_op_bldg_13104_shinjuku-ku_lod2/data/data184.b3dm"
+    },
+    {
+      "path": "media/survey/source/data199.b3dm",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 5123484,
+      "sha256": "d5a3b0880b5e0466be5b00a79cd7a5f8a3c9b2b11714d9a68308420182382816",
+      "url": "https://assets.cms.plateau.reearth.io/assets/57/e338bc-4e38-447c-a82e-0f4a7b075ed0/13100_tokyo23-ku_2022_3dtiles_1_1_op_bldg_13104_shinjuku-ku_lod2/data/data199.b3dm"
+    },
+    {
+      "path": "media/survey/ward_182_0.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 5370158,
+      "sha256": "8972d3ffc7da68816116c1ddc138ca94517b50b5388e5da5439b2f593e132941"
+    },
+    {
+      "path": "media/survey/ward_182_1.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 1135000,
+      "sha256": "47d0ca0c77f7602662456f57d7cc38bcc5e6047261a960d84817ca4b3599cdb3"
+    },
+    {
+      "path": "media/survey/ward_182_2.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 438814,
+      "sha256": "c670a076e2e45aae8fbff3b2548e3060bdef2098448949ade3cfc9c8a6e5504f"
+    },
+    {
+      "path": "media/survey/ward_184_0.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 5604341,
+      "sha256": "53549c02be322620ce0642e8cd5a80c74deed2827c5cb3a03d57dc56c91049da"
+    },
+    {
+      "path": "media/survey/ward_184_1.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 1243590,
+      "sha256": "ef5364f3b5e2449b96cb633e9091a431bacfec771665509b5d533989ced2ffb1"
+    },
+    {
+      "path": "media/survey/ward_184_2.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 67682,
+      "sha256": "e149fe7dfc1e5ff0e5150cc533e2fe5c078fbab1307eb0905e5e1c7dcf08fe1c"
+    },
+    {
+      "path": "media/survey/ward_184_3.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 81308,
+      "sha256": "0a6b582344c5672d907f8f46d585b86d6078d657fb0f395bec8ecc712f9c291e"
+    },
+    {
+      "path": "media/survey/ward_184_4.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 141895,
+      "sha256": "4589d4cbf9a731301aa91b620c7208a3b19ed4bb91ac439711e32354bbc09f5e"
+    },
+    {
+      "path": "media/survey/ward_184_5.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 23153,
+      "sha256": "abe1926913810de31f3af570ee49eeb0a4dcd3fcf4d3c8a88c4b1dca03bef7f9"
+    },
+    {
+      "path": "media/survey/ward_199_0.jpg",
+      "delivery": "bundled",
+      "source_id": "plateau",
+      "bytes": 4427087,
+      "sha256": "8d35189709531861ecad3763f19b3fe832a0767f9f65e4593492a6ec3eb36e75"
+    },
+    {
+      "path": "media/v3/Screen_Reference.jpg",
+      "delivery": "bundled",
+      "source_id": "prints",
+      "bytes": 1318508,
+      "sha256": "dd7ce8259e62bb8715dd93f546b7e79923254fb4e36696881fc79ed0c47241f6"
+    },
+    {
+      "path": "media/v3/gallery_deck_grain.png",
+      "delivery": "bundled",
+      "source_id": "deck",
+      "bytes": 3407523,
+      "sha256": "ffb51a6f6911601bca58d0ee3325d17b2da58e272da20a924d2ec3eb51667cf8"
+    },
+    {
+      "path": "media/v3/river_ward/circular.png",
+      "delivery": "bundled",
+      "source_id": "river_graphics",
+      "bytes": 56110,
+      "sha256": "f4846a24a4966091941f1e129c2b6696f67a4ffd179377342b827cd54e74751b"
+    },
+    {
+      "path": "media/v3/river_ward/evening-post.png",
+      "delivery": "bundled",
+      "source_id": "river_graphics",
+      "bytes": 100599,
+      "sha256": "b8aa1f5c0142b241c6899a0280ee3455e47fe190c65413dcc939cb305316fc82"
+    },
+    {
+      "path": "media/v3/river_ward/exchange.png",
+      "delivery": "bundled",
+      "source_id": "river_graphics",
+      "bytes": 45772,
+      "sha256": "6b0df1097609486becdb11f779cbd721636375efcc0ef532e71f2738adf50051"
+    },
+    {
+      "path": "production/v3/still_folio/liangtan_evening_timetable.png",
+      "delivery": "bundled",
+      "source_id": "timetable",
+      "bytes": 151424,
+      "sha256": "5cbb14782db946451488760906ae2ecd7ab8c45dee779ee3415991c014372225"
+    }
+  ],
+  "profiles": {
+    "first_edition": [
+      "audio/sources/Pedestrian_Voices.wav",
+      "audio/sources/Pontoon_Marina.wav",
+      "audio/sources/Scott_Buckley_Beyond_These_Walls.mp3",
+      "audio/sources/Tram_Passing_02.wav",
+      "media/Jupiter_PIA07782_NASA_JPL_SSI.jpg",
+      "media/fonts/NotoSansSC-VF.ttf",
+      "media/fonts/SourceHanSansJP-Bold.otf"
+    ]
+  }
+}

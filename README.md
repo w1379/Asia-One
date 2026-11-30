@@ -1,0 +1,45 @@
+# 亚洲一号 / Asia One
+
+在 Blender 的空场景里造一座长 45 公里、内径 8 公里的圆筒城市，再从水边一路拍到失重的轴心。本仓库公开 Codex 参与制作时使用的 Python 源码、建模输入和检查工具。你可以只重建第一版拍一张图，也可以沿制作顺序生成绿荫南埠、北岸商埠和两部滨水短片的可编辑场景。[观看作品与全景](https://w1379.com/asia-one/)
+
+![第二版轴心联廊机位，圆筒内壁的楼群延伸到头顶](media/Camera_reference_II.jpg)
+
+### 从零拍出第 499 帧
+
+在可写的仓库副本根目录用 PowerShell 运行。使用 Blender 5.2 LTS、Python 3.12、FFmpeg 和 FFprobe。Blender 的 Python 负责 `bpy`、OpenVDB 和几何，普通 Python 负责获取素材和混音。如果 Blender 已在 PATH，可略过设置 `BLENDER` 的那一行。
+
+```powershell
+$env:BLENDER = 'C:/Program Files/Blender Foundation/Blender 5.2/blender.exe'
+python -m pip install numpy pillow
+python tools/assets.py fetch --first-edition
+python tools/build.py prepare --first-only
+python tools/build.py scenes --through v1
+python tools/build.py preview
+```
+
+打开本机生成的 `scenes/Asia One.blend` 即可编辑，`proofs/frame499.png` 是 A 机位的 320 × 150、2 样本 Cycles 检查图。预览默认自动选择计算设备，需要强制 CPU 时设置 `$env:ASIA_CYCLES_DEVICE = 'CPU'`。
+
+### 继续建到绿荫两岸
+
+在刚才的副本里继续运行。全量准备会重算两个云体及五份主线混音。如果直接从全新副本开始，省去场景命令中的 `--from-stage v2`。
+
+```powershell
+python tools/assets.py fetch
+python tools/build.py prepare
+python tools/build.py scenes --from-stage v2 --through city
+python tools/build.py check city
+```
+
+每一代都写入独立场景。最后打开 `scenes/Asia One - Luyin City.blend` 即可查看城市剪辑和它的摄影机。用 `python tools/build.py list` 查询全部 11 个阶段及原脚本，或用 `--through north` 在北岸精修模型停下。本次完整构建在本地生成约 4.15 GB 的场景，素材、音轨与渲染缓存另计。
+
+| 我想研究 | 入口 |
+| --- | --- |
+| 运行顺序、设备和中途恢复 | [给 Coding Agent 的工作说明](AGENTS.md) |
+| 圆筒几何、实测楼群、街区重建和两次影片改剪 | [创作过程与源码导读](docs/process.md) |
+| 立体全景、轴心走廊、摄影集、桌面漫步 | [可选分支](docs/branches.md) |
+| 实际跑过哪些检查、与制作原件有哪些差异 | [复现记录](docs/verification.md) |
+| 素材作者、许可、外部原件及 SHA-256 | [第三方声明](THIRD_PARTY.md) · [输入清单](manifests/assets.json) |
+
+### 许可与作品来源
+
+原创项目代码及其配套说明采用 [MIT 许可证](LICENSE)。第三方素材、字体和第三方程序按各自条款使用。四个模型或音乐原件在首次准备时从作者站点下载并校验。小说设定来自刘慈欣《三体Ⅲ·死神永生》，本项目为独立创作。使用本仓库的软件许可不授予小说改编权。原电影母版使用过的 NGX / DLSS 专有后期未随库分发，公开渲染以原生 Cycles 为准。

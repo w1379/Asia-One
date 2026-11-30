@@ -1,0 +1,24 @@
+[Script Info]
+Title: Asia One
+ScriptType: v4.00+
+PlayResX: 3440
+PlayResY: 1440
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Era,Noto Sans JP,34,&H00CAD8D9,&H00CAD8D9,&H740D1113,&H62000000,0,0,0,0,100,100,4,0,1,0.6,1,7,0,0,0,1
+Style: Title,Noto Serif SC,128,&H00ECF0ED,&H00ECF0ED,&H760D1113,&H68000000,0,0,0,0,100,100,9.5,0,1,0.9,1,7,0,0,0,1
+Style: Author,Noto Sans JP,32,&H00CBD2CB,&H00CBD2CB,&H720D1113,&H62000000,0,0,0,0,100,100,0.7,0,1,0.6,1,7,0,0,0,1
+Style: Track,Noto Serif SC,57,&H00E5E6DD,&H00E5E6DD,&H4A0D1113,&H51000000,0,0,0,0,100,100,0.8,0,1,1.4,1.7,3,0,0,0,1
+Style: Composer,Noto Sans JP,32,&H00D2D9D4,&H00D2D9D4,&H4A0D1113,&H51000000,0,0,0,0,100,100,0.5,0,1,1.1,1.4,3,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:04.13,Era,,0,0,0,,{\pos(746,109)\fad(640,460)}BUNKER ERA   /   YEAR 11
+Dialogue: 1,0:00:00.69,0:00:04.16,Title,,0,0,0,,{\move(739,165,739,158,0,1200)\fad(740,490)}ASIA ONE
+Dialogue: 1,0:00:01.06,0:00:04.11,Author,,0,0,0,,{\pos(747,336)\fad(550,440)}From Liu Cixin’s {\i1}Death’s End{\i0}
+Dialogue: 0,0:00:26.52,0:00:29.40,Track,,0,0,0,,{\pos(3240,1280)\fad(500,410)}Beyond These Walls
+Dialogue: 1,0:00:26.68,0:00:29.40,Composer,,0,0,0,,{\pos(3240,1332)\fad(470,410)}Music by Scott Buckley   /   CC BY 4.0
