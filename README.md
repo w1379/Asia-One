@@ -2,6 +2,8 @@
 
 在 Blender 的空场景里造一座长 45 公里、内径 8 公里的圆筒城市，再从水边一路拍到失重的轴心。这里收录了 Codex 参与制作时使用的 Python 源码、建模输入和检查工具。你可以只重建第一版拍一张图，也可以沿制作顺序生成绿荫南埠、北岸商埠和两部滨水短片的可编辑场景。[观看作品与全景](https://w1379.com/asia-one/)
 
+Asia One is a procedural Blender reconstruction of the rotating space city in Liu Cixin’s *Death’s End*, the third novel in the *Three-Body Problem* trilogy. Use the Python scripts and source assets to build editable Blender scenes of the cylinder, waterfront districts and bridges. [Blender 3D 资产与场景重建指南 / Asset guide](https://w1379.com/asia-one/blender-assets/)
+
 **在 Bilibili 看成片**
 
 - [GPT-6.2 Astra 重建《三体》亚洲一号太空城](https://www.bilibili.com/video/BV1vVst6eELd/)
